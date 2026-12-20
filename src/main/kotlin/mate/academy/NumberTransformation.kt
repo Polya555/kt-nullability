@@ -7,5 +7,11 @@ package mate.academy
  */
 
 fun getReminder(numberStr: String?) : Int? {
-    return null
+    val number = numberStr?.toIntOrNull()
+    if (number == null) {
+        return null
+    } else {
+        var reminder = (number * 3 + 10) % 11
+        return reminder
+    }
 }
