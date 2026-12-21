@@ -5,13 +5,16 @@ package mate.academy
     If the number is present, multiply it by 3, then add 10 and return the reminder of dividing by 11.
     If the number is not present return null
  */
+private const val multiplier = 3
+private const val additional = 10
+private const val reminder = 11
 
 fun getReminder(numberStr: String?) : Int? {
     val number = numberStr?.toIntOrNull()
     if (number == null) {
         return null
     } else {
-        var reminder = (number * 3 + 10) % 11
+        var reminder = (number * multiplier + additional) % reminder
         return reminder
     }
 }
